@@ -1,0 +1,40 @@
+[
+  {
+    "id": "RL-H1",
+    "route": "R-H",
+    "revision": 1,
+    "reported": "2027-02-01T08:00:00+08:00",
+    "windows": {
+      "noon": 1200,
+      "late": 850
+    },
+    "cents_per_kwh": 4,
+    "impacted": []
+  },
+  {
+    "id": "RL-E1",
+    "route": "R-E",
+    "revision": 1,
+    "reported": "2027-02-01T08:00:00+08:00",
+    "windows": {
+      "noon": 900,
+      "late": 900
+    },
+    "cents_per_kwh": 5,
+    "impacted": []
+  },
+  {
+    "id": "RL-H2",
+    "route": "R-H",
+    "revision": 2,
+    "reported": "2027-02-01T10:05:00+08:00",
+    "windows": {
+      "noon": 400,
+      "late": 850
+    },
+    "cents_per_kwh": 4,
+    "impacted": [
+      "OLD-M"
+    ]
+  }
+]

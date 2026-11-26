@@ -1,0 +1,20 @@
+[
+  {
+    "id": "OLD-M",
+    "purchase": "P-17",
+    "offer": "S-M1",
+    "window": "noon",
+    "kwh": 950,
+    "cost": 45,
+    "accepted_at": "2027-02-01T09:00:00+08:00"
+  },
+  {
+    "id": "OLD-E",
+    "purchase": "P-17",
+    "offer": "S-E1",
+    "window": "late",
+    "kwh": 500,
+    "cost": 56,
+    "accepted_at": "2027-02-01T09:00:00+08:00"
+  }
+]

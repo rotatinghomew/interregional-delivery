@@ -1,0 +1,42 @@
+[
+  {
+    "id": "S-M1",
+    "seller": "河西风电",
+    "route": "R-H",
+    "window": "noon",
+    "kwh": 1050,
+    "cents_per_kwh": 41,
+    "kind": "green",
+    "expires": "2027-02-01T10:00:00+08:00"
+  },
+  {
+    "id": "S-E1",
+    "seller": "山南配售",
+    "route": "R-E",
+    "window": "late",
+    "kwh": 800,
+    "cents_per_kwh": 51,
+    "kind": "mixed",
+    "expires": "2027-02-01T10:00:00+08:00"
+  },
+  {
+    "id": "S-M2",
+    "seller": "舟原光电",
+    "route": "R-E",
+    "window": "noon",
+    "kwh": 750,
+    "cents_per_kwh": 47,
+    "kind": "green",
+    "expires": "2027-02-01T11:00:00+08:00"
+  },
+  {
+    "id": "S-E2",
+    "seller": "海口风电",
+    "route": "R-H",
+    "window": "late",
+    "kwh": 850,
+    "cents_per_kwh": 52,
+    "kind": "green",
+    "expires": "2027-02-01T11:00:00+08:00"
+  }
+]

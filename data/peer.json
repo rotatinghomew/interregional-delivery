@@ -1,0 +1,77 @@
+[
+  {
+    "path": "/reservations/rebook-17",
+    "expect": {
+      "action": "reserve",
+      "legs": [
+        {
+          "leg_id": "NEW-M",
+          "route": "R-E",
+          "window": "noon",
+          "kwh": 740
+        },
+        {
+          "leg_id": "NEW-E",
+          "route": "R-H",
+          "window": "late",
+          "kwh": 40
+        }
+      ]
+    },
+    "responses": [
+      {
+        "legs": [
+          {
+            "leg_id": "NEW-M",
+            "status": "accepted"
+          },
+          {
+            "leg_id": "NEW-E",
+            "status": "pending"
+          }
+        ]
+      },
+      {
+        "legs": [
+          {
+            "leg_id": "NEW-M",
+            "status": "accepted"
+          },
+          {
+            "leg_id": "NEW-E",
+            "status": "declined"
+          }
+        ]
+      }
+    ],
+    "drop_first_reply": true
+  },
+  {
+    "path": "/reservations/release-17",
+    "expect": {
+      "action": "release",
+      "reservation_ids": [
+        "NEW-M"
+      ]
+    },
+    "responses": [
+      {
+        "legs": [
+          {
+            "leg_id": "NEW-M",
+            "status": "pending"
+          }
+        ]
+      },
+      {
+        "legs": [
+          {
+            "leg_id": "NEW-M",
+            "status": "accepted"
+          }
+        ]
+      }
+    ],
+    "drop_first_reply": false
+  }
+]
